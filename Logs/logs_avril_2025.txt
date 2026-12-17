@@ -1,0 +1,177 @@
+Date: 2025-04-03 09:24:31, Action: Pourcentage batterie modifié : 90 % -> 91 %
+Date: 2025-04-03 09:24:31, Action: Tension batterie modifiée : 14.66 -> 14.71
+Date: 2025-04-03 09:24:35, Action: Pourcentage batterie modifié : 91 % -> 90 %
+Date: 2025-04-03 09:24:35, Action: Tension batterie modifiée : 14.71 -> 14.66
+Date: 2025-04-03 09:24:36, Action: Pourcentage batterie modifié : 90 % -> 91 %
+Date: 2025-04-03 09:24:36, Action: Tension batterie modifiée : 14.66 -> 14.71
+Date: 2025-04-03 09:24:38, Action: Pourcentage batterie modifié : 91 % -> 90 %
+Date: 2025-04-03 09:24:38, Action: Tension batterie modifiée : 14.71 -> 14.66
+Date: 2025-04-03 09:24:39, Action: Pourcentage batterie modifié : 90 % -> 91 %
+Date: 2025-04-03 09:24:39, Action: Tension batterie modifiée : 14.66 -> 14.71
+Date: 2025-04-03 09:24:41, Action: Pourcentage batterie modifié : 91 % -> 90 %
+Date: 2025-04-03 09:24:41, Action: Tension batterie modifiée : 14.71 -> 14.66
+Date: 2025-04-03 09:24:42, Action: Pourcentage batterie modifié : 90 % -> 91 %
+Date: 2025-04-03 09:24:42, Action: Tension batterie modifiée : 14.66 -> 14.71
+Date: 2025-04-03 09:24:47, Action: Pourcentage batterie modifié : 91 % -> 90 %
+Date: 2025-04-03 09:24:47, Action: Tension batterie modifiée : 14.71 -> 14.66
+Date: 2025-04-03 09:24:50, Action: Pourcentage batterie modifié : 90 % -> 91 %
+Date: 2025-04-03 09:24:50, Action: Tension batterie modifiée : 14.66 -> 14.71
+Date: 2025-04-03 09:24:51, Action: Pourcentage batterie modifié : 91 % -> 90 %
+Date: 2025-04-03 09:24:51, Action: Tension batterie modifiée : 14.71 -> 14.66
+Date: 2025-04-03 09:24:53, Action: Pourcentage batterie modifié : 90 % -> 91 %
+Date: 2025-04-03 09:24:53, Action: Tension batterie modifiée : 14.66 -> 14.71
+Date: 2025-04-03 09:24:55, Action: Pourcentage batterie modifié : 91 % -> 90 %
+Date: 2025-04-03 09:24:55, Action: Tension batterie modifiée : 14.71 -> 14.66
+Date: 2025-04-03 09:24:56, Action: Pourcentage batterie modifié : 90 % -> 91 %
+Date: 2025-04-03 09:24:56, Action: Tension batterie modifiée : 14.66 -> 14.71
+Date: 2025-04-03 09:24:58, Action: Pourcentage batterie modifié : 91 % -> 90 %
+Date: 2025-04-03 09:24:58, Action: Tension batterie modifiée : 14.71 -> 14.66
+Date: 2025-04-03 09:25:00, Action: Pourcentage batterie modifié : 90 % -> 91 %
+Date: 2025-04-03 09:25:00, Action: Tension batterie modifiée : 14.66 -> 14.71
+Date: 2025-04-03 09:25:07, Action: Pourcentage batterie modifié : 91 % -> 90 %
+Date: 2025-04-03 09:25:07, Action: Tension batterie modifiée : 14.71 -> 14.66
+Date: 2025-04-03 09:25:11, Action: Pourcentage batterie modifié : 90 % -> 91 %
+Date: 2025-04-03 09:25:11, Action: Tension batterie modifiée : 14.66 -> 14.71
+Date: 2025-04-03 09:25:16, Action: Pourcentage batterie modifié : 91 % -> 90 %
+Date: 2025-04-03 09:40:28, Action: Pourcentage batterie modifié : 94 %% -> 93 %
+Date: 2025-04-03 09:40:29, Action: Pourcentage batterie modifié : 93 %% -> 94 %
+Date: 2025-04-03 09:40:38, Action: Pourcentage batterie modifié : 94 %% -> 93 %
+Date: 2025-04-03 09:40:39, Action: Pourcentage batterie modifié : 93 %% -> 94 %
+Date: 2025-04-03 09:40:43, Action: Pourcentage batterie modifié : 94 %% -> 93 %
+Date: 2025-04-03 09:40:45, Action: Pourcentage batterie modifié : 93 %% -> 94 %
+Date: 2025-04-03 09:40:49, Action: Pourcentage batterie modifié : 94 %% -> 93 %
+Date: 2025-04-03 09:40:50, Action: Pourcentage batterie modifié : 93 %% -> 94 %
+Date: 2025-04-03 09:40:55, Action: Pourcentage batterie modifié : 94 %% -> 93 %
+Date: 2025-04-03 09:40:56, Action: Pourcentage batterie modifié : 93 %% -> 94 %
+Date: 2025-04-03 09:41:07, Action: Pourcentage batterie modifié : 94 %% -> 93 %
+Date: 2025-04-03 09:41:08, Action: Pourcentage batterie modifié : 93 %% -> 94 %
+Date: 2025-04-03 09:41:09, Action: Pourcentage batterie modifié : 94 %% -> 93 %
+Date: 2025-04-03 09:41:12, Action: Pourcentage batterie modifié : 93 %% -> 94 %
+Date: 2025-04-03 09:41:17, Action: Pourcentage batterie modifié : 94 %% -> 93 %
+Date: 2025-04-03 09:41:18, Action: Pourcentage batterie modifié : 93 %% -> 94 %
+Date: 2025-04-03 09:41:19, Action: Pourcentage batterie modifié : 94 %% -> 93 %
+Date: 2025-04-03 09:41:20, Action: Pourcentage batterie modifié : 93 %% -> 94 %
+Date: 2025-04-03 09:41:27, Action: Pourcentage batterie modifié : 94 %% -> 93 %
+Date: 2025-04-03 09:41:28, Action: Pourcentage batterie modifié : 93 %% -> 94 %
+Date: 2025-04-03 09:41:29, Action: Pourcentage batterie modifié : 94 %% -> 93 %
+Date: 2025-04-03 09:41:32, Action: Pourcentage batterie modifié : 93 %% -> 94 %
+Date: 2025-04-03 09:41:38, Action: Pourcentage batterie modifié : 94 %% -> 93 %
+Date: 2025-04-03 09:41:39, Action: Pourcentage batterie modifié : 93 %% -> 94 %
+Date: 2025-04-03 09:41:40, Action: Pourcentage batterie modifié : 94 %% -> 93 %
+Date: 2025-04-03 09:41:41, Action: Pourcentage batterie modifié : 93 %% -> 94 %
+Date: 2025-04-03 09:41:44, Action: Pourcentage batterie modifié : 94 %% -> 93 %
+Date: 2025-04-03 09:41:45, Action: Pourcentage batterie modifié : 93 %% -> 94 %
+Date: 2025-04-03 09:41:54, Action: Pourcentage batterie modifié : 94 %% -> 93 %
+Date: 2025-04-03 09:41:55, Action: Pourcentage batterie modifié : 93 %% -> 94 %
+Date: 2025-04-03 09:42:03, Action: Pourcentage batterie modifié : 94 %% -> 93 %
+Date: 2025-04-03 09:42:04, Action: Pourcentage batterie modifié : 93 %% -> 94 %
+Date: 2025-04-03 09:42:10, Action: Pourcentage batterie modifié : 94 %% -> 93 %
+Date: 2025-04-03 09:42:11, Action: Pourcentage batterie modifié : 93 %% -> 94 %
+Date: 2025-04-03 09:42:15, Action: Pourcentage batterie modifié : 94 %% -> 93 %
+Date: 2025-04-03 09:42:16, Action: Pourcentage batterie modifié : 93 %% -> 94 %
+Date: 2025-04-03 09:42:46, Action: Pourcentage batterie modifié : 94 %% -> 93 %
+Date: 2025-04-03 09:42:47, Action: Pourcentage batterie modifié : 93 %% -> 94 %
+Date: 2025-04-03 09:42:49, Action: Pourcentage batterie modifié : 94 %% -> 93 %
+Date: 2025-04-03 09:42:50, Action: Pourcentage batterie modifié : 93 %% -> 94 %
+Date: 2025-04-03 09:42:54, Action: Pourcentage batterie modifié : 94 %% -> 93 %
+Date: 2025-04-03 09:42:59, Action: Pourcentage batterie modifié : 93 %% -> 94 %
+Date: 2025-04-03 09:43:07, Action: Pourcentage batterie modifié : 94 %% -> 93 %
+Date: 2025-04-03 09:43:10, Action: Pourcentage batterie modifié : 93 %% -> 94 %
+Date: 2025-04-03 09:43:16, Action: Pourcentage batterie modifié : 94 %% -> 93 %
+Date: 2025-04-03 09:43:18, Action: Pourcentage batterie modifié : 93 %% -> 94 %
+Date: 2025-04-03 09:43:27, Action: Pourcentage batterie modifié : 94 %% -> 93 %
+Date: 2025-04-03 09:43:29, Action: Pourcentage batterie modifié : 93 %% -> 94 %
+Date: 2025-04-03 09:43:37, Action: Pourcentage batterie modifié : 94 %% -> 93 %
+Date: 2025-04-03 09:43:38, Action: Pourcentage batterie modifié : 93 %% -> 94 %
+Date: 2025-04-03 09:43:40, Action: Pourcentage batterie modifié : 94 %% -> 93 %
+Date: 2025-04-03 09:43:41, Action: Pourcentage batterie modifié : 93 %% -> 94 %
+Date: 2025-04-03 09:43:46, Action: Pourcentage batterie modifié : 94 %% -> 93 %
+Date: 2025-04-03 09:43:47, Action: Pourcentage batterie modifié : 93 %% -> 94 %
+Date: 2025-04-03 09:43:59, Action: Pourcentage batterie modifié : 94 %% -> 93 %
+Date: 2025-04-03 09:44:00, Action: Pourcentage batterie modifié : 93 %% -> 94 %
+Date: 2025-04-03 09:44:09, Action: Pourcentage batterie modifié : 94 %% -> 93 %
+Date: 2025-04-03 09:44:11, Action: Pourcentage batterie modifié : 93 %% -> 94 %
+Date: 2025-04-03 09:44:15, Action: Pourcentage batterie modifié : 94 %% -> 93 %
+Date: 2025-04-03 09:44:20, Action: Pourcentage batterie modifié : 93 %% -> 94 %
+Date: 2025-04-03 09:44:28, Action: Pourcentage batterie modifié : 94 %% -> 93 %
+Date: 2025-04-03 09:44:29, Action: Pourcentage batterie modifié : 93 %% -> 94 %
+Date: 2025-04-03 09:44:46, Action: Pourcentage batterie modifié : 94 %% -> 93 %
+Date: 2025-04-03 09:44:49, Action: Pourcentage batterie modifié : 93 %% -> 94 %
+Date: 2025-04-03 09:44:56, Action: Pourcentage batterie modifié : 94 %% -> 93 %
+Date: 2025-04-03 09:44:57, Action: Pourcentage batterie modifié : 93 %% -> 94 %
+Date: 2025-04-03 09:45:12, Action: Pourcentage batterie modifié : 94 %% -> 93 %
+Date: 2025-04-03 09:45:17, Action: Pourcentage batterie modifié : 93 %% -> 94 %
+Date: 2025-04-03 09:45:36, Action: Pourcentage batterie modifié : 94 %% -> 93 %
+Date: 2025-04-03 09:45:37, Action: Pourcentage batterie modifié : 93 %% -> 94 %
+Date: 2025-04-03 09:45:42, Action: Pourcentage batterie modifié : 94 %% -> 93 %
+Date: 2025-04-03 09:45:43, Action: Pourcentage batterie modifié : 93 %% -> 94 %
+Date: 2025-04-03 09:45:52, Action: Pourcentage batterie modifié : 94 %% -> 93 %
+Date: 2025-04-03 09:45:54, Action: Pourcentage batterie modifié : 93 %% -> 94 %
+Date: 2025-04-03 09:45:58, Action: Pourcentage batterie modifié : 94 %% -> 93 %
+Date: 2025-04-03 09:45:59, Action: Pourcentage batterie modifié : 93 %% -> 94 %
+Date: 2025-04-03 09:51:49, Action: Pourcentage batterie modifié : 94% -> 93%
+Date: 2025-04-03 09:51:51, Action: Pourcentage batterie modifié : 93% -> 94%
+Date: 2025-04-03 09:51:57, Action: Pourcentage batterie modifié : 94% -> 93%
+Date: 2025-04-03 09:51:58, Action: Pourcentage batterie modifié : 93% -> 94%
+Date: 2025-04-03 09:51:59, Action: Pourcentage batterie modifié : 94% -> 93%
+Date: 2025-04-03 09:52:00, Action: Pourcentage batterie modifié : 93% -> 94%
+Date: 2025-04-03 09:52:03, Action: Pourcentage batterie modifié : 94% -> 93%
+Date: 2025-04-03 09:52:04, Action: Pourcentage batterie modifié : 93% -> 94%
+Date: 2025-04-03 09:52:05, Action: Pourcentage batterie modifié : 94% -> 93%
+Date: 2025-04-03 09:52:06, Action: Pourcentage batterie modifié : 93% -> 94%
+Date: 2025-04-03 09:52:08, Action: Pourcentage batterie modifié : 94% -> 82%
+Date: 2025-04-03 09:52:09, Action: Pourcentage batterie modifié : 82% -> 63%
+Date: 2025-04-03 09:52:10, Action: Pourcentage batterie modifié : 63% -> 53%
+Date: 2025-04-03 09:52:12, Action: Pourcentage batterie modifié : 53% -> 55%
+Date: 2025-04-03 09:52:13, Action: Pourcentage batterie modifié : 55% -> 53%
+Date: 2025-04-03 09:52:14, Action: Pourcentage batterie modifié : 53% -> 45%
+Date: 2025-04-03 09:52:15, Action: Pourcentage batterie modifié : 45% -> 40%
+Date: 2025-04-03 09:52:16, Action: Pourcentage batterie modifié : 40% -> 37%
+Date: 2025-04-03 09:52:19, Action: Pourcentage batterie modifié : 37% -> 38%
+Date: 2025-04-03 09:52:20, Action: Pourcentage batterie modifié : 38% -> 37%
+Date: 2025-04-03 09:52:26, Action: Pourcentage batterie modifié : 37% -> 38%
+Date: 2025-04-03 09:52:27, Action: Pourcentage batterie modifié : 38% -> 37%
+Date: 2025-04-03 09:52:28, Action: Pourcentage batterie modifié : 37% -> 38%
+Date: 2025-04-03 09:52:29, Action: Pourcentage batterie modifié : 38% -> 37%
+Date: 2025-04-03 09:52:42, Action: Pourcentage batterie modifié : 37% -> 38%
+Date: 2025-04-03 09:52:43, Action: Pourcentage batterie modifié : 38% -> 37%
+Date: 2025-04-03 09:52:51, Action: Pourcentage batterie modifié : 37% -> 38%
+Date: 2025-04-03 09:52:52, Action: Pourcentage batterie modifié : 38% -> 37%
+Date: 2025-04-03 09:52:58, Action: Pourcentage batterie modifié : 37% -> 38%
+Date: 2025-04-03 09:52:59, Action: Pourcentage batterie modifié : 38% -> 37%
+Date: 2025-04-03 09:53:00, Action: Pourcentage batterie modifié : 37% -> 38%
+Date: 2025-04-03 09:53:01, Action: Pourcentage batterie modifié : 38% -> 37%
+Date: 2025-04-03 09:53:07, Action: Pourcentage batterie modifié : 37% -> 38%
+Date: 2025-04-03 09:53:08, Action: Pourcentage batterie modifié : 38% -> 37%
+Date: 2025-04-03 09:53:17, Action: Pourcentage batterie modifié : 37% -> 38%
+Date: 2025-04-03 09:53:18, Action: Pourcentage batterie modifié : 38% -> 37%
+Date: 2025-04-03 09:53:24, Action: Pourcentage batterie modifié : 37% -> 38%
+Date: 2025-04-03 09:53:25, Action: Pourcentage batterie modifié : 38% -> 37%
+Date: 2025-04-03 09:53:32, Action: Pourcentage batterie modifié : 37% -> 38%
+Date: 2025-04-03 09:53:33, Action: Pourcentage batterie modifié : 38% -> 37%
+Date: 2025-04-03 09:53:39, Action: Pourcentage batterie modifié : 37% -> 38%
+Date: 2025-04-03 09:53:41, Action: Pourcentage batterie modifié : 38% -> 37%
+Date: 2025-04-03 09:54:45, Action: Pourcentage batterie modifié : 37% -> 38%
+Date: 2025-04-03 09:54:46, Action: Pourcentage batterie modifié : 38% -> 37%
+Date: 2025-04-03 09:54:51, Action: Pourcentage batterie modifié : 37% -> 38%
+Date: 2025-04-03 09:54:52, Action: Pourcentage batterie modifié : 38% -> 37%
+Date: 2025-04-03 09:55:01, Action: Pourcentage batterie modifié : 37% -> 38%
+Date: 2025-04-03 09:55:02, Action: Pourcentage batterie modifié : 38% -> 37%
+Date: 2025-04-03 09:55:08, Action: Pourcentage batterie modifié : 37% -> 38%
+Date: 2025-04-03 09:55:09, Action: Pourcentage batterie modifié : 38% -> 37%
+Date: 2025-04-03 09:55:17, Action: Pourcentage batterie modifié : 37% -> 38%
+Date: 2025-04-03 09:55:18, Action: Pourcentage batterie modifié : 38% -> 37%
+Date: 2025-04-03 09:55:23, Action: Pourcentage batterie modifié : 37% -> 38%
+Date: 2025-04-03 09:55:25, Action: Pourcentage batterie modifié : 38% -> 37%
+Date: 2025-04-03 09:55:26, Action: Pourcentage batterie modifié : 37% -> 38%
+Date: 2025-04-03 09:55:27, Action: Pourcentage batterie modifié : 38% -> 37%
+Date: 2025-04-03 09:55:50, Action: Pourcentage batterie modifié : 37% -> 38%
+Date: 2025-04-03 09:55:51, Action: Pourcentage batterie modifié : 38% -> 37%
+Date: 2025-04-03 09:55:54, Action: Lampadaire modifié : Allume -> Eteint
+Date: 2025-04-03 09:56:00, Action: Pourcentage batterie modifié : 37% -> 38%
+Date: 2025-04-03 09:56:01, Action: Pourcentage batterie modifié : 38% -> 37%
+Date: 2025-04-03 09:56:02, Action: Lampadaire modifié : Eteint -> Allume
+Date: 2025-04-03 09:56:04, Action: Pourcentage batterie modifié : 37% -> 38%
+Date: 2025-04-03 09:56:05, Action: Pourcentage batterie modifié : 38% -> 37%
+Date: 2025-04-03 09:56:06, Action: Pourcentage batterie modifié : 37% -> 38%
+Date: 2025-04-03 09:56:07, Action: Pourcentage batterie modifié : 38% -> 37%

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administration Némo</title>
+    <link rel="icon" href="icon-nemo.png" type="image/png"> <!-- Lien pour le favicon -->
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Mode clair (par défaut) */
+        body {
+            font-family: 'Quicksand', sans-serif;
+            background-image: url('background-nemo.png'); /* Image de fond pour le mode clair */
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #000; /* Texte noir */
+        }
+
+        .container {
+            background-color: rgba(255, 255, 255, 0.801); /* Blanc transparent */
+            width: 80%;
+            max-width: 400px;
+            padding: 40px;
+            text-align: center;
+            border: none;
+            border-radius: 5px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.3); /* Légère ombre */
+        }
+
+        .logo {
+            width: 250px; /* Augmente la largeur de l'image */
+            height: auto; /* Maintient les proportions */
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            font-size: 24px;
+            margin-bottom: 20px;
+            color: #000;
+        }
+
+        .login-form input {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            background-color: #ffffff;
+            border: 1px solid #ccc;
+            color: #333;
+            font-size: 16px;
+            border-radius: 5px;
+        }
+
+        .login-form button {
+            background-color: #FDE9A5; /* Jaune que tu m'as donné */
+            color: #111;
+            padding: 12px;
+            width: 100%;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+
+        .login-form button:hover {
+            background-color: #e8d38b; /* Jaune un peu plus foncé au survol */
+        }
+
+        /* Pour rendre le rectangle plus petit sur les petits écrans */
+        @media (max-width: 480px) {
+            .container {
+                width: 90%;
+                padding: 20px;
+            }
+
+            .logo {
+                width: 80px;
+            }
+
+            h2 {
+                font-size: 20px;
+            }
+
+            .login-form input {
+                padding: 10px;
+            }
+
+            .login-form button {
+                padding: 10px;
+            }
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            background-color: rgba(255, 255, 255, 0.5);
+            backdrop-filter: blur(5px);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header img {
+            height: 40px;
+        }
+
+        .logout-btn {
+            padding: 10px 20px;
+            background-color: #FDE9A5;
+            border: none;
+            border-radius: 8px;
+            color: #111;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .logout-btn:hover {
+            background-color: #e8d38b;
+        }
+
+        .logo {
+            height: 100px; /* Hauteur souhaitée */
+            width: 200px; /* Largeur souhaitée */
+            object-fit: cover; /* Recadre l'image pour remplir le rectangle */
+            object-position: center; /* Centre l'image dans le rectangle */
+        }
+
+        /* Mode sombre */
+        @media (prefers-color-scheme: dark) {
+            body {
+                background-image: url('background-nemo-dark.png'); /* Image de fond pour le mode sombre */
+                background-size: cover;
+                background-position: center;
+                background-attachment: fixed;
+                background-color: #121212; /* Couleur de fond sombre */
+                color: #fff; /* Texte blanc */
+            }
+
+            .container {
+                background-color: rgba(0, 0, 0, 0.359); /* Blanc transparent en mode sombre */
+                box-shadow: 0 0 15px rgba(255, 255, 255, 0.2); /* Ombre claire */
+            }
+
+            .login-form input {
+                background-color: #333; /* Fond sombre pour les champs */
+                color: #fff; /* Texte blanc */
+                border: 1px solid #555; /* Bordure sombre */
+            }
+
+            .login-form button {
+                background-color: #444; /* Bouton sombre */
+                color: #fff; /* Texte blanc */
+            }
+
+            .login-form button:hover {
+                background-color: #666; /* Bouton plus clair au survol */
+            }
+
+            h2 {
+                color: #ffffff; /* Texte jaune pour le rendre visible en mode sombre */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <img src="entete-nemo.png" alt="Logo Némo" class="logo"> <!-- Remplace par ton logo -->
+        <h2>Bienvenue sur le panel administrateur</h2>
+        <div class="login-form">
+            <input type="text" id="username" placeholder="Nom d'utilisateur"> <!-- Champ pour le nom d'utilisateur -->
+            <input type="password" id="password" placeholder="Mot de passe">
+            <button type="submit" id="submitButton">Connexion</button>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('submitButton').addEventListener('click', function () {
+            const enteredUsername = document.getElementById('username').value;
+            const enteredPassword = document.getElementById('password').value;
+            // Compte de démonstration : les comptes de l'équipe ont été retirés de la version publique.
+            const passwords = {
+                'demo': 'demo'
+            };
+
+            if (passwords[enteredUsername] === enteredPassword) {
+                window.location.href = "admin.nemo.panel.html"; // Redirection si les identifiants sont corrects
+            } else {
+                alert('Nom d\'utilisateur ou mot de passe incorrect. Veuillez réessayer.');
+            }
+        });
+    </script>
+
+</body>
+</html>

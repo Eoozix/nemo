@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administration Némo</title>
+    <link rel="icon" href="icon-nemo.png" type="image/png">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        /* Mode clair (par défaut) */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-image: url('background-nemo.png'); /* Image de fond pour le mode clair */
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            margin: 0;
+            padding: 0;
+            color: #000; /* Texte noir */
+        }
+
+        .box {
+            background-color: rgba(255, 255, 255, 0.808); /* Blanc transparent */
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            background-color: rgba(255, 255, 255, 0.5);
+            backdrop-filter: blur(5px);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        /* Mode sombre */
+        @media (prefers-color-scheme: dark) {
+            body {
+                background-image: url('background-nemo-dark.png'); /* Image de fond pour le mode sombre */
+                background-size: cover;
+                background-position: center;
+                background-attachment: fixed;
+                background-color: #121212; /* Couleur de fond sombre */
+                color: #fff; /* Texte blanc */
+            }
+
+            .box {
+                background-color: rgba(0, 0, 0, 0.488); /* Noir transparent */
+                box-shadow: 0 4px 8px rgba(255, 255, 255, 0.1); /* Ombre claire */
+            }
+
+            .header {
+                background-color: rgba(0, 0, 0, 0.5); /* Fond sombre pour l'en-tête */
+                color: #fff; /* Texte blanc */
+            }
+
+            .logout-btn {
+                background-color: #444; /* Bouton sombre */
+                color: #fff; /* Texte blanc */
+            }
+
+            .logout-btn:hover {
+                background-color: #666; /* Bouton plus clair au survol */
+            }
+
+            .download-btn {
+                background-color: #444; /* Bouton sombre */
+                color: #fff; /* Texte blanc */
+            }
+
+            .download-btn:hover {
+                background-color: #666; /* Bouton plus clair au survol */
+            }
+
+            th {
+                background-color: #444; /* Fond sombre pour les en-têtes de tableau */
+                color: #fff; /* Texte blanc */
+            }
+
+            .header {
+            background-color: rgba(0, 0, 0, 0.5); /* Fond noir transparent */
+            color: #fff; /* Texte blanc */
+        }
+        }
+
+        .header img {
+            height: 100px; /* Hauteur souhaitée */
+            width: 200px; /* Largeur souhaitée */
+            object-fit: cover; /* Recadre l'image pour remplir le rectangle */
+            object-position: center; /* Centre l'image dans le rectangle */
+        }
+
+        .logout-btn {
+            padding: 10px 20px;
+            background-color: #FDE9A5;
+            border: none;
+            border-radius: 8px;
+            color: #111;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .logout-btn:hover {
+            background-color: #e8d38b;
+        }
+
+        .main-container {
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .columns-wrapper {
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            gap: 40px;
+            width: 100%;
+            max-width: 1200px;
+        }
+
+        .column {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .download-btn {
+            width: 100%;
+            padding: 10px;
+            background-color: #FDE9A5;
+            color: #111;
+            border: none;
+            border-radius: 8px;
+            margin: 10px 0;
+            text-align: center;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .download-btn:hover,
+        .activation-btn button:hover {
+            background-color: #e8d38b;
+        }
+
+        .activation-btn {
+            margin-top: 20px;
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .activation-btn button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 8px;
+            background-color: #FDE9A5;
+            color: #111;
+            cursor: pointer;
+            flex: 1;
+        }
+
+        .chart-container {
+            background-color: #fff;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 300px;
+            margin: 0 auto;
+        }
+
+        canvas {
+            width: 100% !important;
+            height: auto !important;
+        }
+
+        table {
+            width: 100%;
+            margin-top: 20px;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 12px;
+            border: 1px solid #ddd;
+            text-align: left;
+        }
+
+        th {
+            background-color: #FDE9A5;
+            color: #111;
+        }
+
+        .battery {
+            position: relative;
+            width: 200px;
+            height: 60px;
+            border: 2px solid #ddd;
+            border-radius: 12px;
+            margin: 0 auto;
+            background-color: #f1f1f1;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+
+        .battery::after {
+            content: '';
+            position: absolute;
+            top: 20%;
+            right: -8px;
+            width: 8px;
+            height: 60%;
+            background-color: #ddd;
+            border-radius: 2px;
+        }
+
+        .battery-level {
+            height: 100%;
+            background-color: #4CAF50;
+            border-radius: 10px 0 0 10px;
+            transition: width 0.5s ease, background-color 0.5s ease;
+        }
+
+        #batteryPercentage {
+            text-align: center;
+            font-size: 18px;
+            margin-top: 10px;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <img src="entete-nemo.png" alt="Logo Némo">
+        <button class="logout-btn" onclick="location.href='admin.nemo.html'">Déconnexion</button>
+    </div>
+
+    <div class="main-container">
+        <div class="columns-wrapper">
+            <div class="column">
+                <div class="box">
+                    <h2>Logs Mensuels</h2>
+                    <a href="../LOGS/logs_mars_2025.txt" download>
+                        <button class="download-btn">Télécharger les Logs de Mars 2025</button>
+                    </a>
+                    <a href="../LOGS/logs_avril_2025.txt" download>
+                        <button class="download-btn">Télécharger les Logs d'Avril 2025</button>
+                    </a>
+                    <a href="../LOGS/logs_mai_2025.txt" download>
+                        <button class="download-btn">Télécharger les Logs de Mai 2025</button>
+                    </a>
+                    <a href="../LOGS/logs_juin_2025.txt" download>
+                        <button class="download-btn">Télécharger les Logs de Juin 2025</button>
+                    </a>
+                </div>
+
+                <div class="box">
+                    <h2>Activation Manuelle du Pont</h2>
+                    <div class="activation-btn">
+                        <button>Remonter</button>
+                        <button>Abaisser</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="column">
+                <div class="box chart-container">
+                    <h2>État de la Batterie</h2>
+                    <div class="battery">
+                        <div class="battery-level" id="batteryLevel" style="width: 0%;"></div>
+                    </div>
+                    <p id="batteryPercentage">--%</p>
+                </div>
+
+                <div class="box">
+                    <h2>Données Système</h2>
+                    <table>
+                        <tr>
+                            <th>Paramètre</th>
+                            <th>Valeur</th>
+                            <th>Tension (V)</th>
+                        </tr>
+                        <tr>
+                            <td>Batterie</td>
+                            <td id="battery">Chargement...</td>
+                            <td id="voltage">Chargement...</td>
+                        </tr>
+                        <tr>
+                            <td>Passerelle</td>
+                            <td colspan="2" id="bridge">Chargement...</td>
+                        </tr>
+                        <tr>
+                            <td>Bateau</td>
+                            <td colspan="2" id="boat">Chargement...</td>
+                        </tr>
+                        <tr>
+                            <td>Pompe</td>
+                            <td colspan="2" id="pump">Chargement...</td>
+                        </tr>
+                        <tr>
+                            <td>Lampadaires</td>
+                            <td colspan="2" id="lights">Chargement...</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Détection du mode sombre
+        const isDarkMode = window.matchMedia('(prefers-color-scheme: dark)').matches;
+
+        // Configuration des couleurs du graphique
+        const chartColors = isDarkMode
+            ? { background: '#333', text: '#fff', grid: '#555', bar: '#888' } // Mode sombre
+            : { background: '#fff', text: '#000', grid: '#ddd', bar: '#FDE9A5' }; // Mode clair
+
+        // Création du graphique
+        var ctx1 = document.getElementById('batteryChart').getContext('2d');
+        var batteryChart = new Chart(ctx1, {
+            type: 'bar',
+            data: {
+                labels: ['Batterie'],
+                datasets: [{
+                    label: 'Chargée (%)',
+                    data: [0],
+                    backgroundColor: chartColors.bar
+                }]
+            },
+            options: {
+                responsive: true,
+                plugins: {
+                    legend: {
+                        display: true,
+                        labels: {
+                            color: chartColors.text // Couleur du texte de la légende
+                        }
+                    }
+                },
+                scales: {
+                    x: {
+                        grid: {
+                            color: chartColors.grid // Couleur de la grille
+                        },
+                        ticks: {
+                            color: chartColors.text // Couleur des labels
+                        }
+                    },
+                    y: {
+                        grid: {
+                            color: chartColors.grid // Couleur de la grille
+                        },
+                        ticks: {
+                            color: chartColors.text // Couleur des labels
+                        }
+                    }
+                },
+                layout: {
+                    backgroundColor: chartColors.background // Couleur de fond
+                }
+            }
+        });
+    </script>
+</body>
+</html>
